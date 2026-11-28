@@ -1,0 +1,31 @@
+{
+  "name": "nexorix-cursor-plugins",
+  "owner": {
+    "name": "Nexorix",
+    "email": "support@nexorix.com"
+  },
+  "metadata": {
+    "description": "Official LordBase, SyAuth and Nexrayon remote MCP plugins by Nexorix.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lordbase",
+      "source": "plugins/lordbase",
+      "description": "Managed PostgreSQL, Redis and MongoDB: inspect databases, run queries, monitor health and manage backups.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "syauth",
+      "source": "plugins/syauth",
+      "description": "Manage SyAuth workspaces, OAuth applications, users and groups; inspect statistics and audit events.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "nexrayon",
+      "source": "plugins/nexrayon",
+      "description": "Manage Nexrayon store products, inventory, cash-on-delivery orders and shipment tracking.",
+      "version": "1.0.0"
+    }
+  ]
+}
