@@ -1,0 +1,21 @@
+{
+  "name": "lordbase",
+  "version": "1.0.0",
+  "description": "Managed PostgreSQL, Redis and MongoDB: inspect databases, run queries, monitor health and manage backups.",
+  "author": {
+    "name": "Nexorix",
+    "email": "support@nexorix.com"
+  },
+  "homepage": "https://lordbase.com",
+  "license": "MIT",
+  "keywords": [
+    "databases",
+    "postgresql",
+    "redis",
+    "mongodb",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json",
+  "repository": "https://github.com/nexorix-inc/cursor-plugins"
+}

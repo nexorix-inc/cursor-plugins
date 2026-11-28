@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lordbase": {
+      "url": "https://api.lordbase.com/e/v1/mcp/"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "syauth": {
+      "url": "https://api.syauth.com/e/v1/assistant/mcp"
+    }
+  }
+}

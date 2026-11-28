@@ -1,0 +1,20 @@
+{
+  "name": "syauth",
+  "version": "1.0.0",
+  "description": "Manage SyAuth workspaces, OAuth applications, users and groups; inspect statistics and audit events.",
+  "author": {
+    "name": "Nexorix",
+    "email": "support@nexorix.com"
+  },
+  "homepage": "https://syauth.com",
+  "license": "MIT",
+  "keywords": [
+    "authentication",
+    "oauth",
+    "identity",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json",
+  "repository": "https://github.com/nexorix-inc/cursor-plugins"
+}

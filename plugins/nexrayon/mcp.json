@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nexrayon": {
+      "url": "https://api.nexrayon.com/mcp"
+    }
+  }
+}

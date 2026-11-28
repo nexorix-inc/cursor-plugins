@@ -1,0 +1,21 @@
+{
+  "name": "nexrayon",
+  "version": "1.0.0",
+  "description": "Manage Nexrayon store products, inventory, cash-on-delivery orders and shipment tracking.",
+  "author": {
+    "name": "Nexorix",
+    "email": "support@nexorix.com"
+  },
+  "homepage": "https://nexrayon.com",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "products",
+    "inventory",
+    "orders",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json",
+  "repository": "https://github.com/nexorix-inc/cursor-plugins"
+}
