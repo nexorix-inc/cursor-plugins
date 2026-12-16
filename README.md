@@ -4,7 +4,7 @@ Three first-party remote MCP plugins, maintained by Nexorix:
 
 | Plugin | Purpose | Endpoint |
 |---|---|---|
-| [LordBase](plugins/lordbase/README.md) | Managed databases, queries and backups | https://api.lordbase.com/e/v1/mcp/ |
+| [LordBase](plugins/lordbase/README.md) | Managed databases, backups and PostgreSQL Data API | https://api.lordbase.com/e/v1/mcp/ |
 | [SyAuth](plugins/syauth/README.md) | Application authentication and identity management | https://api.syauth.com/e/v1/assistant/mcp |
 | [Nexrayon](plugins/nexrayon/README.md) | Products, inventory, orders and shipments | https://api.nexrayon.com/mcp |
 
