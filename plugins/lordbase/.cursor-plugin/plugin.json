@@ -1,7 +1,7 @@
 {
   "name": "lordbase",
-  "version": "1.0.0",
-  "description": "Managed PostgreSQL, Redis and MongoDB: inspect databases, run queries, monitor health and manage backups.",
+  "version": "1.0.1",
+  "description": "Manage PostgreSQL, Redis and MongoDB, and work with published PostgreSQL Data APIs.",
   "author": {
     "name": "Nexorix",
     "email": "support@nexorix.com"

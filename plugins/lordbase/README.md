@@ -31,6 +31,14 @@ Access is revocable in the product dashboard. If an expiring token has no refres
 token, authenticate again when it expires. Never commit account credentials or
 access tokens.
 
+## Use the PostgreSQL Data API
+
+Reconnect LordBase with **Manage Data API projects** to request a project, follow provisioning and inspect or wake the API. Basic and Pro support self-service activation for eligible new PostgreSQL projects. Enterprise access is arranged with LordBase. For a developer token, use `read_data_api` to inspect projects and `manage_data_api` to request, retry or wake them, in addition to the workspace and database scopes you need.
+
+To work with application records, choose **Read application data** or **Read and write application data**, select the project and sign in through SyAuth. This authorization uses the published Data API contract and PostgreSQL row-level security. The write option allows changes to published resources after you confirm the operation. Clients configured with a static developer token use the management tools. Application access requires a client that supports the OAuth sign-in.
+
+[Data API guide](https://lordbase.com/docs/api/data-api-pilot/)
+
 ## Example prompts
 
 - List my workspaces and their databases.
