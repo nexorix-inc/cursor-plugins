@@ -11,7 +11,8 @@ for entry in market['plugins']:
  folder=(root/entry['source']).resolve();assert folder.is_relative_to(root) and folder.is_dir()
  manifest=json.loads((folder/'.cursor-plugin/plugin.json').read_text())
  assert manifest['name']==name and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',name)
- assert manifest['version']=='1.0.0' and manifest['description'] and manifest['author']['name']=='Nexorix'
+ assert re.fullmatch(r'\d+\.\d+\.\d+',manifest['version']) and manifest['version']==entry['version']
+ assert manifest['description'] and manifest['author']['name']=='Nexorix'
  assert manifest['mcpServers']=='mcp.json'
  config=json.loads((folder/'mcp.json').read_text())
  assert config=={'mcpServers':{name:{'url':expected[name]}}}
